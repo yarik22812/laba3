@@ -1,0 +1,46 @@
+make: Entering directory '/workspace/scratch/0f158e6b48af/work/lab3_baseline'
+g++ -std=c++17 -Wall -Wextra -Wpedantic -O2 -Isrc src/modAlphaCipher.cpp src/TableCipher.cpp tests/main.cpp tests/test_modAlphaCipher.cpp tests/test_TableCipher.cpp -o test_runner
+./test_runner
+PASS AKey_ValidKey
+PASS AKey_LongKey
+PASS AKey_LowercaseKey
+PASS AKey_DigitKey
+PASS AKey_PunctuationKey
+PASS AKey_WhitespaceKey
+PASS AKey_EmptyKey
+FAIL AKey_WeakKey: expected cipher_error
+PASS AEncrypt_Uppercase
+PASS AEncrypt_Lowercase
+PASS AEncrypt_Punctuation
+PASS AEncrypt_Digits
+PASS AEncrypt_Empty
+PASS AEncrypt_NonLetters
+PASS AEncrypt_MaxShift
+PASS ADecrypt_Uppercase
+PASS ADecrypt_Lowercase
+PASS ADecrypt_Spaces
+PASS ADecrypt_Digits
+PASS ADecrypt_Punctuation
+PASS ADecrypt_Empty
+PASS ADecrypt_MaxShift
+PASS TKey_ValidKey
+PASS TKey_FullLengthKey
+PASS TKey_ZeroKey
+PASS TKey_NegativeKey
+PASS TKey_WeakKey
+PASS TEncrypt_Multiple
+PASS TEncrypt_Padded
+PASS TEncrypt_Punctuation
+PASS TEncrypt_LatinDigits
+PASS TEncrypt_Empty
+PASS TEncrypt_Spaces
+PASS TEncrypt_TooShort
+PASS TDecrypt_Multiple
+PASS TDecrypt_Padded
+PASS TDecrypt_Punctuation
+PASS TDecrypt_LatinDigits
+PASS TDecrypt_Empty
+PASS TDecrypt_InvalidLength
+Total: 40; passed: 39; failed: 1
+make: *** [Makefile:11: test] Error 1
+make: Leaving directory '/workspace/scratch/0f158e6b48af/work/lab3_baseline'
